@@ -83,3 +83,77 @@ body.nutrition-personal { margin:0; }
 .ck-cover-preview:hover,.ck-cover-preview:focus-visible {transform:translateY(-5px);}
 .ck-book-art .ck-cover-preview img {width:100%;height:auto;box-shadow:8px 8px 0 #231333;}
 @media(prefers-reduced-motion:reduce){.ck-cover-preview{transition:none;}}
+
+/* Rasta Bob's kitchen — a distinct visual introduction to CKPT nutrition. */
+.nutrition-personal .ck-rasta-hero {
+    position:relative; isolation:isolate; display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center;
+    gap:clamp(20px,5vw,80px); min-height:clamp(550px,47vw,730px);
+    padding:clamp(56px,7vw,110px) max(6vw,22px) 0;
+    background:#100d16; overflow:hidden;
+}
+.nutrition-personal .ck-rasta-hero .n-cover-content {align-self:center; padding:0 0 clamp(35px,5vw,70px); max-width:740px;}
+.nutrition-personal .ck-rasta-hero .rasta-intro {
+    color:#d2b4f9; font-size:clamp(16px,2vw,24px); margin:0 0 17px;
+    letter-spacing:.025em; font-weight:700;
+}
+.nutrition-personal .ck-rasta-hero h1 {
+    font-size:clamp(60px,8vw,124px); line-height:.88; text-transform:uppercase;
+    color:#fff; letter-spacing:-.01em; margin:0 0 25px; overflow-wrap:normal;
+}
+.nutrition-personal .ck-rasta-hero h1 span {color:var(--green); display:block;}
+.nutrition-personal .ck-rasta-hero .n-cover-content > p:not(.rasta-intro) {font-size:clamp(17px,1.5vw,21px); max-width:530px; line-height:1.6; margin:0 0 25px;}
+.rasta-actions {display:flex; align-items:center; flex-wrap:wrap; gap:15px 24px;}
+.nutrition-personal .ck-rasta-hero .n-cover-btn {font-size:16px; padding:13px 20px; text-align:center;}
+.rasta-secondary {color:#fff; text-underline-offset:5px; font:17px open_sans,sans-serif;}
+.rasta-secondary:hover {color:var(--green);}
+.rasta-visual {position:relative; isolation:isolate; align-self:end; display:grid; place-items:end center; min-width:0;}
+.rasta-disc {position:absolute; z-index:-1; width:95%; aspect-ratio:1; border-radius:50%; background:var(--dark_purple); bottom:-6%; left:2.5%;}
+.rasta-disc::after {content:""; position:absolute; inset:-15px; border:1px solid #8156b4; border-radius:50%; opacity:.6;}
+.rasta-visual img {display:block; width:100%; max-height:650px; height:auto; object-fit:contain; object-position:bottom center; animation:ckRastaEnter .8s ease-out both;}
+@keyframes ckRastaEnter {from {opacity:0; transform:translateY(28px);} to {opacity:1; transform:translateY(0);}}
+.nutrition-personal .ck-mission {background:#291a3d; padding:clamp(48px,7vw,100px) max(5vw,22px); color:white; overflow:hidden;}
+.ck-mission-inner {width:100%; max-width:1260px; margin:auto; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.7fr) minmax(0,1fr); gap:clamp(22px,4vw,52px); align-items:center;}
+.ck-mission-label {color:#c8a4fa; font:700 16px open_sans,sans-serif; margin:0 0 12px;}
+.ck-mission-heading h2 {font:clamp(42px,5vw,76px)/.92 'built tilting',sans-serif; color:white; margin:0 0 22px; text-transform:uppercase;}
+.ck-mission-heading h2 span {color:var(--green);}
+.ck-mission-heading > p:not(.ck-mission-label) {font:18px/1.6 open_sans,sans-serif; color:#eee5f7; margin:0 0 20px;}
+.ck-mission-heading a {font:17px open_sans,sans-serif; color:var(--green); text-underline-offset:5px;}
+.ck-mission-photo {position:relative; margin:0; align-self:stretch; min-width:0;}
+.ck-mission-photo img {display:block; width:100%; height:100%; max-height:540px; min-height:350px; object-fit:cover; object-position:center 30%;}
+.ck-mission-photo figcaption {position:absolute; bottom:0; inset-inline:0; padding:14px 12px; background:#0d0b12d9; color:#fff; font:18px 'built tilting',sans-serif;}
+.ck-mission-list {list-style:none; padding:0; margin:0; min-width:0;}
+.ck-mission-list li {padding:15px 0; border-bottom:1px solid #ffffff25;}
+.ck-mission-list li:first-child {padding-top:0;}
+.ck-mission-list li:last-child {border-bottom:0; padding-bottom:0;}
+.ck-mission-list h3 {font:clamp(22px,2.2vw,32px)/1 'built tilting',sans-serif; color:white; margin:0 0 7px;}
+.ck-mission-list p {font:16px/1.5 open_sans,sans-serif; color:#dfd1ed; margin:0;}
+.ck-mission-list.in-view li {animation:ckRastaEnter .55s both;}
+.ck-mission-list.in-view li:nth-child(2) {animation-delay:.11s;}
+.ck-mission-list.in-view li:nth-child(3) {animation-delay:.22s;}
+.ck-mission-list.in-view li:nth-child(4) {animation-delay:.33s;}
+@media(max-width:970px){
+    .ck-mission-inner {grid-template-columns:minmax(0,1fr) minmax(0,.75fr);}
+    .ck-mission-list {grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 32px;}
+    .ck-mission-list li {padding:12px 0!important; border-bottom:1px solid #ffffff25;}
+    .ck-mission-photo img {max-height:400px; min-height:260px;}
+}
+@media(max-width:760px){
+    .nutrition-personal .ck-rasta-hero {grid-template-columns:minmax(0,1fr); min-height:0; gap:0; padding:48px 5% 0;}
+    .nutrition-personal .ck-rasta-hero .n-cover-content {padding:0 0 20px;}
+    .nutrition-personal .ck-rasta-hero h1 {font-size:clamp(53px,12vw,86px);}
+    .rasta-visual {width:min(88%,460px); justify-self:center;}
+    .rasta-disc {bottom:-8%;}
+    .ck-mission-inner {gap:24px; align-items:center;}
+    .ck-mission-heading h2 {font-size:clamp(38px,8vw,56px);}
+    .ck-mission-photo img {height:100%; max-height:400px; min-height:250px;}
+}
+@media(max-width:480px){
+    .ck-mission-inner {grid-template-columns:minmax(0,1fr);}
+    .ck-mission-photo {max-width:100%;}
+    .ck-mission-photo img {height:300px; object-position:center 28%;}
+    .ck-mission-list {grid-template-columns:minmax(0,1fr); gap:0;}
+}
+@media(prefers-reduced-motion:reduce){
+    .rasta-visual img,.ck-mission-list.in-view li {animation:none;}
+}

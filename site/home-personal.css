@@ -1,0 +1,45 @@
+/* Homepage-only personal photography and real CKPT content. */
+.ck-home .hero-card {transform:none; border-radius:14px;}
+.ck-home .hero-card::before {background:linear-gradient(to top,#0009,transparent 40%);}
+.ck-home .hero-card::after {content:"COACH KING PT"; font-size:clamp(26px,4vw,38px);}
+.ck-home .hero-card img {object-position:center 32%;}
+.ck-home .service-card:nth-child(1) img {object-position:center 35%;}
+.ck-home .service-card:nth-child(2) img {object-position:72% center;}
+.ck-home .service-card:nth-child(3) img {object-position:center 28%;}
+.ck-home .service-card::before {background:linear-gradient(to top,#000e,transparent 75%);}
+.ck-home .form_section {background:#17101f; height:auto;}
+.ck-home .JTC {background:#241532;}
+.ck-home .JTC::before {background:none;}
+.ck-action,.ck-home-kitchen {box-sizing:border-box; color:#fff; font-family:open_sans,sans-serif; padding:clamp(48px,7vw,96px) max(5vw,22px);}
+.ck-action *, .ck-home-kitchen * {box-sizing:border-box;}
+.ck-action {background:#100c17;}
+.ck-action-inner,.ck-home-kitchen-inner {max-width:1180px; margin:auto; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(25px,6vw,75px);}
+.ck-action h2,.ck-home-kitchen h2 {color:white; font:clamp(46px,6.8vw,88px)/.92 'built tilting',sans-serif; margin:0 0 20px; text-transform:uppercase;}
+.ck-action h2 span,.ck-home-kitchen h2 span {color:var(--green);}
+.ck-action-copy > p:not(.section-tag),.ck-home-kitchen p {font-size:19px; line-height:1.6; color:#e3d9ed; max-width:480px; margin:0 0 24px;}
+.ck-action-link {display:inline-block; color:#100c17; background:var(--green); padding:14px 20px; border-radius:5px; text-decoration:none; font-size:17px;}
+.ck-action-link:hover {background:#fff;}
+.ck-action-media {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.72fr); align-items:center; gap:clamp(10px,3vw,33px);}
+.ck-action-media video {display:block; width:100%; max-height:510px; aspect-ratio:9/16; object-fit:contain; background:#000; border-radius:10px;}
+.ck-action-stat {border-left:2px solid var(--purple); padding-left:clamp(10px,2vw,23px); min-width:0;}
+.ck-action-stat strong {color:white; font:clamp(45px,6vw,88px)/.9 'built tilting',sans-serif; white-space:nowrap;}
+.ck-action-stat strong span {color:var(--green); font-size:.5em;}
+.ck-action-stat p {margin:10px 0 0;color:#c4acd9;font-size:18px;}
+.ck-home-kitchen {background:#6c3baa;}
+.ck-home-kitchen-inner {grid-template-columns:minmax(0,.58fr) minmax(0,1fr);}
+.ck-home-book-art {display:block; width:min(100%,300px); justify-self:center;}
+.ck-home-book-art img {display:block; width:100%; height:auto; box-shadow:12px 12px 0 #2d1747; transition:transform .25s;}
+.ck-home-book-art:hover img {transform:translateY(-4px);}
+@media(max-width:760px){
+    .ck-action-inner {grid-template-columns:minmax(0,1fr);}
+    .ck-action-media {max-width:490px; width:100%; margin:auto;}
+    .ck-home-kitchen-inner {grid-template-columns:minmax(0,.65fr) minmax(0,1fr); gap:22px;}
+    .ck-home-kitchen h2 {font-size:clamp(35px,7vw,65px);}
+    .ck-home-kitchen p {font-size:16px;}
+}
+@media(max-width:480px){
+    .ck-home-kitchen-inner {grid-template-columns:minmax(0,1fr);}
+    .ck-home-book-art {width: min(64%,220px);}
+    .ck-action-stat strong {font-size:clamp(42px,13vw,63px);}
+}
+@media(prefers-reduced-motion:reduce){.ck-home-book-art img{transition:none;}}
