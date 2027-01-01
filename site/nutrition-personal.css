@@ -1,0 +1,85 @@
+/* Nutrition-only editorial refresh. Loaded after shared index.css. */
+body.nutrition-personal { margin:0; }
+.nutrition-personal :is(.n_cover,.nutrition-manifesto,.nutrition-wheel-section,.mistake-list,.meal-carousel-section,.ck-cookbook,.ck-coach-note),
+.nutrition-personal :is(.n_cover,.nutrition-manifesto,.nutrition-wheel-section,.mistake-list,.meal-carousel-section,.ck-cookbook,.ck-coach-note) * { box-sizing:border-box; }
+.nutrition-personal .n_cover { margin:0; padding:110px max(5vw,22px) 75px; min-height:680px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); gap:clamp(20px,4vw,70px); background:#101014; align-items:center; }
+.nutrition-personal .n_cover::before,.nutrition-personal .n_cover::after,.nutrition-personal .n-cover-content::before,.nutrition-personal .n-cover-content::after,.nutrition-personal .n-cover-btn::before { content:none; }
+.nutrition-personal .n-cover-content { width:100%; max-width:690px; margin:0; padding:0; border:0; }
+.nutrition-personal .n-cover-content h1 { margin:0 0 22px; font-size:clamp(40px,5.6vw,86px); line-height:1; overflow-wrap:anywhere; }
+.nutrition-personal .n-cover-content h1 span { color:#ad83e5; text-shadow:none; }
+.nutrition-personal .n-cover-btn { width:auto; box-shadow:none; border-radius:5px; }
+.coach-hero-photo { position:relative; margin:0; min-width:0; border-bottom:6px solid var(--purple); }
+.coach-hero-photo img { width:100%; height:clamp(320px,40vw,580px); display:block; object-fit:cover; object-position:center 32%; }
+.coach-hero-photo figcaption { position:absolute; bottom:0; inset-inline:0; padding:28px 18px 16px; background:linear-gradient(transparent,#000c); color:white; font:24px 'built tilting',sans-serif; }
+.coach-hero-photo figcaption span { display:block; font:15px open_sans,sans-serif; color:#ddd; }
+.nutrition-personal .nutrition-manifesto { padding:clamp(55px,7vw,100px) 5%; }
+.nutrition-personal .nutrition-manifesto-inner { width:100%; max-width:1180px; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(25px,5vw,65px); }
+.nutrition-personal .manifesto-heading { margin:0; min-width:0; }
+.nutrition-personal .manifesto-board { width:100%; min-width:0; grid-template-columns:minmax(0,1fr) minmax(0,.9fr); transform:none; }
+.nutrition-personal .manifesto-card { min-width:0; overflow-wrap:anywhere; }
+/* A structured wheel: the hub and all five features have their own grid cells. */
+.nutrition-personal .nutrition-wheel-section { background:#181020; padding:80px 5%; }
+.nutrition-personal .nutrition-wheel-section::before,.nutrition-personal .nutrition-wheel-section::after { content:none; }
+.nutrition-personal .nutrition-system { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr); grid-template-areas:'one hub two' 'three hub four' '. five .'; gap:22px; min-height:0; transform:none; margin:0; place-items:stretch; }
+.nutrition-personal .nutrition-system::before,.nutrition-personal .nutrition-system::after { content:none; }
+.nutrition-personal .system-hub { grid-area:hub; align-self:center; justify-self:center; width:100%; max-width:310px; aspect-ratio:1; min-height:0; padding:28px; border-radius:50%; background:#6c3baa; box-shadow:0 0 0 8px #8156b425; }
+.nutrition-personal .system-item { position:relative; inset:auto; width:100%; min-height:0; padding:23px; border-radius:10px; background:#281b38; border:1px solid #8156b45c; }
+.nutrition-personal .item-1 {grid-area:one} .nutrition-personal .item-2 {grid-area:two} .nutrition-personal .item-3 {grid-area:three;display:block} .nutrition-personal .item-4 {grid-area:four} .nutrition-personal .item-5 {grid-area:five}
+.nutrition-personal .system-item h3 {color:white;}
+/* Cookbook: a bold editorial feature, not another collection of cards. */
+.ck-cookbook { background:#6c3baa; color:#fff; padding:clamp(38px,6vw,95px) 5%; }
+.ck-cookbook-inner {max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(25px,5vw,70px);align-items:center;}
+.ck-edition {font:16px open_sans,sans-serif;letter-spacing:2px;color:#eee;margin:0 0 20px;}
+.ck-cookbook h2 {font:clamp(46px,6vw,88px)/.95 'built tilting',sans-serif;margin:0 0 22px;color:white;}
+.ck-cookbook h2 span {color:var(--green);}
+.ck-cookbook-copy > p:not(.ck-edition) {font:20px/1.5 open_sans,sans-serif;max-width:460px;margin:0 0 24px;}
+.ck-book-link {display:inline-flex;align-items:center;gap:24px;background:var(--green);color:#000;padding:15px 22px;font:20px open_sans,sans-serif;text-decoration:none;}
+.ck-book-link:hover {background:white;color:#000;}
+.ck-download {display:block;width:fit-content;color:white;font:16px open_sans,sans-serif;margin-top:14px;text-underline-offset:4px;}
+.ck-kitchen-photo {margin:0;min-width:0;}
+.ck-kitchen-photo img {display:block;width:100%;height:auto;box-shadow:12px 12px 0 #231333;}
+.ck-kitchen-photo figcaption {font:15px open_sans,sans-serif;margin-top:20px;}
+.ck-coach-note {background:#111014;color:white;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center;padding:60px 8%;}
+.ck-coach-note video {display:block;width:100%;max-width:620px;aspect-ratio:16/9;object-fit:contain;background:#000;}
+.ck-coach-note h2 {font:clamp(40px,5vw,70px)/1 'built tilting',sans-serif;color:#ad83e5;margin:0 0 15px;}
+.ck-coach-note p {font:20px/1.5 open_sans,sans-serif;max-width:480px;}
+/* Fade the track itself so the background shows through, without mismatched shadows. */
+.nutrition-personal .carousel-container {width:100%;mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent);}
+.nutrition-personal .carousel-container::before,.nutrition-personal .carousel-container::after {content:none;}
+.nutrition-personal .carousel-track {--meal-gap:22px;gap:var(--meal-gap);animation:ckMealLoop 75s linear infinite;}
+.nutrition-personal .carousel-track:hover {animation-play-state:paused;}
+@keyframes ckMealLoop {to {transform:translateX(calc(-50% - var(--meal-gap)/2));}}
+.nutrition-personal .meal-card img {filter:saturate(1.12) contrast(1.03);}
+.nutrition-personal .meal-card::before {background:linear-gradient(to top,#000e,transparent 62%);}
+@media(max-width:1000px){
+ .nutrition-personal .nutrition-manifesto-inner,.ck-cookbook-inner {grid-template-columns:minmax(0,1fr);}
+ .nutrition-personal .nutrition-system {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:'hub hub' 'one two' 'three four' 'five five';}
+ .nutrition-personal .system-hub {aspect-ratio:auto;border-radius:12px;max-width:none;}
+}
+@media(max-width:760px){
+ .nutrition-personal .n_cover {grid-template-columns:minmax(0,1fr);min-height:0;padding:105px 5% 75px;}
+ .nutrition-personal .n-cover-content h1 {font-size:clamp(38px,10vw,64px);}
+ .coach-hero-photo img {height:auto;max-height:500px;}
+ .nutrition-personal .mistake-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:14px;}
+ .nutrition-personal .accordion-mistake {margin-top:0;}
+ .ck-coach-note {grid-template-columns:minmax(0,1fr);}
+ .nutrition-personal .carousel-track {--meal-gap:16px;}
+}
+@media(max-width:480px){
+ .nutrition-personal .manifesto-board {grid-template-columns:minmax(0,1fr);}
+ .nutrition-personal .manifesto-card.large,.nutrition-personal .dark-card {grid-column:auto;grid-row:auto;min-height:0;}
+ .nutrition-personal .nutrition-system {grid-template-columns:minmax(0,1fr);grid-template-areas:'hub' 'one' 'two' 'three' 'four' 'five';}
+}
+@media(prefers-reduced-motion:reduce){
+ .nutrition-personal .carousel-track {animation:none;}
+ .nutrition-personal .carousel-container {overflow-x:auto;mask-image:none;}
+ .nutrition-personal .scroll-reveal {opacity:1;visibility:visible;transform:none;}
+}
+
+/* Actual cookbook cover alongside the coach's own kitchen thumbnail. */
+.ck-book-art {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.68fr);gap:clamp(12px,2vw,24px);align-items:center;}
+.ck-book-art .ck-kitchen-thumbnail {width:100%;height:auto;box-shadow:none;}
+.ck-cover-preview {display:block;min-width:0;transition:transform .25s ease;}
+.ck-cover-preview:hover,.ck-cover-preview:focus-visible {transform:translateY(-5px);}
+.ck-book-art .ck-cover-preview img {width:100%;height:auto;box-shadow:8px 8px 0 #231333;}
+@media(prefers-reduced-motion:reduce){.ck-cover-preview{transition:none;}}
