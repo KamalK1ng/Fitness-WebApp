@@ -27,3 +27,7 @@
 .ck-home .reviewer .ck-review-caption {color:var(--green); font-size:14px; margin:15px 0 0;}
 @media(max-width:760px){.ck-action-inner {grid-template-columns:minmax(0,1fr);}.ck-action h2{font-size:clamp(40px,9vw,64px);}}
 @media(prefers-reduced-motion:reduce){.ck-video-preview img{transition:none;}}
+
+/* Results used to pull 100px (70px on mobile) over the new featured video. */
+.ck-home .ck-featured-video {position:relative; margin:0; overflow:visible;}
+.ck-home .ck-featured-video + .results {margin-top:0;}

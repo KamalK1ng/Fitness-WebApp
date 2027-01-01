@@ -3003,3 +3003,39 @@ ul li ul:focus {
 
 
 }
+/* Shared CKPT wordmark navigation. Retain the original overlay/dropdown behavior. */
+.navbar > ul {
+  display:flex;
+  align-items:center;
+  gap:clamp(12px,2.3vw,36px);
+  padding:9px clamp(12px,3vw,44px);
+  margin:0;
+  box-sizing:border-box;
+}
+.navbar > ul > li {
+  float:none;
+  padding:0;
+  min-width:0;
+}
+.navbar > ul > li#About {margin-left:auto;}
+.navbar > ul > li > a#a {
+  display:block;
+  position:relative;
+  padding:9px 4px;
+  font-size:clamp(20px,2.2vw,29px);
+  white-space:nowrap;
+}
+.navbar > ul > .ck-nav-brand {flex:none;}
+.ck-nav-brand a {display:block;line-height:0; border-radius:4px;}
+.ck-nav-brand img {display:block;width:clamp(100px,12vw,155px);height:auto;object-fit:contain;}
+.ck-nav-brand a:focus-visible {outline:2px solid var(--green);outline-offset:5px;}
+.navbar .dropdownmenu {margin-top:0;left:0; background:#15101d; border:1px solid #8156b455; border-radius:8px; padding:6px; min-width:130px;}
+.navbar .dropdownmenu li {float:none;padding:10px 12px;}
+.navbar .dropdownmenu li #b {margin-left:0;white-space:nowrap;}
+@media(max-width:800px){
+  .navbar > ul {gap:clamp(5px,2vw,14px);padding:7px 10px;}
+  .navbar > ul > li > a#a {font-size:clamp(15px,4.4vw,20px);padding:8px 2px;}
+  .ck-nav-brand img {width:clamp(79px,24vw,116px);}
+  .navbar .dropdownmenu {min-width:115px;}
+  .nutrition-personal .n_cover.ck-rasta-hero {padding-top:76px;}
+}

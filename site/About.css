@@ -710,3 +710,13 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Rasta Bob photograph: retain the natural landscape composition. */
+.about-personality__media img[src$="rasta-bob-about.webp"] {
+  height:auto;
+  aspect-ratio:4/3;
+  max-height:520px;
+  object-fit:cover;
+  object-position:68% center;
+  filter:brightness(.94) contrast(1.1) saturate(.91);
+}
